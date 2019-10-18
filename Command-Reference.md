@@ -2357,7 +2357,7 @@ This plugin scans for potential Master File Table (MFT) entries in memory (using
 - `--output=body` - print output in [Sleuthkit 3.X body format](http://wiki.sleuthkit.org/index.php?title=Body_file)
 - `--no-check` - Prints out all entries including those with null timestamps
 - `-E/--entry-size` - Changes the default 1024 byte MFT entry size.
-- `-O/--offset` - Prints out the MFT entry at a give offset (comma delimited)
+- `-o/--offset` - Prints out the MFT entry at a give offset (comma delimited)
 
 This plugin may take a while to run before seeing output, since it scans first and then builds the directory tree for full file paths.
 
