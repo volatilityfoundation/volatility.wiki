@@ -20,7 +20,7 @@ You can find a repository of pre-built profiles at the [volatilityfoundation/pro
 
 First, ensure you have the following tools:
 
-  * dwarfdump: `apt-get install dwarfdump` on Debian/Ubuntu or the `libdwarf-tools` package on OpenSuSE, Fedora, and other distributions. If you can't find it in your OS's package manager, build it from the latest [source package](http://reality.sgiweb.org/davea/dwarf.html). Make sure to build `libdwarf` first and then `dwarfdump`. Do not build `dwarfdump2`. Users building profiles on CentOS have also reported success using `libdwarf` from the [Fedora repository](http://pkgs.fedoraproject.org/repo/pkgs/libdwarf/) and getting the ELF utilities via `yum install elfutils-libelf-devel`
+  * dwarfdump: `apt-get install dwarfdump` on Debian/Ubuntu or the `libdwarf-tools` package on OpenSuSE, Fedora, and other distributions. If you can't find it in your OS's package manager, build it from the latest [source package](https://www.prevanders.net/dwarf.html). Make sure to build `libdwarf` first and then `dwarfdump`. Do not build `dwarfdump2`. Users building profiles on CentOS have also reported success using `libdwarf` from the [Fedora repository](http://pkgs.fedoraproject.org/repo/pkgs/libdwarf/) and getting the ELF utilities via `yum install elfutils-libelf-devel`
   * GCC/make: `apt-get install build-essential` on Debial/Ubuntu. `zypper install -t pattern devel_basis` on openSUSE
   * headers for building kernel modules: this is the `kernel-devel` or `linux-headers-generic` package. sometimes you may need to `uname -a` to find your kernel version and then be specific like `apt-get install linux-headers-2.6.24-16.server`
 
